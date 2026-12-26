@@ -2,7 +2,7 @@
 
 # Asmita Mukherjee
 
-### AI Engineer · RAG · LLM Applications · Evaluation
+### Aspiring AI Engineer · RAG · LLM Applications
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented-6E56CF?style=for-the-badge)
@@ -19,8 +19,8 @@
 
 ## About
 
-I build AI applications that answer from real data, and I am building ways to measure whether they are right.
-My focus is **retrieval-augmented generation (RAG)**, **LLM evaluation**, and **tool-using assistants**.
+I build AI applications that answer from real data.
+My focus is **retrieval-augmented generation (RAG)** and **LLM applications**.
 
 **Open to:** AI Engineer · GenAI Developer · Software Engineer
 **Location:** India · Open to remote and on-site roles
@@ -29,28 +29,23 @@ My focus is **retrieval-augmented generation (RAG)**, **LLM evaluation**, and **
 
 ## Projects
 
-| Project | Problem it solves | Stack | Status |
-|---|---|---|---|
-| **RAG Evaluation Platform** | RAG answers are rarely measured | Streamlit · ChromaDB · Ollama · MiniLM | Chatbot built; evaluation in progress |
-| **LLM Gateway** | No shared control over model cost, reliability or routing | FastAPI · Ollama · SQLite | In progress |
-| **MCP Tools Server** | AI assistants need safe access to data | Python · MCP · Flask | In progress |
-| **College Management System** | Student and faculty records spread across forms | React · Flask · MySQL · REST | Built; role-based login |
-
-Code is private for now and available on request.
+| Project | What it does | Stack |
+|---|---|---|
+| **URL RAG Chatbot** | Answers questions from a web page | Python · Streamlit · ChromaDB · Ollama |
+| **College Management System** | Role-based login and student records | React · Flask · MySQL |
+| **JuggadRide** (final-year team project) | Ride sharing for personal vehicle owners | Flutter · Firebase · Google Maps |
 
 ---
 
-## Current focus
+## Learning next
 
-- **RAG evaluation:** retrieval metrics (recall@k, MRR), faithfulness checks, and CI evals
-- **LLM infrastructure:** model routing, fallbacks, caching, and observability
-- **MCP:** exposing tools and data to AI assistants with permission checks in the server
+Measuring whether RAG answers are right, LLM routing, and connecting AI models to tools with MCP.
 
 ---
 
 ## Skills
 
-**AI and data:** RAG · Embeddings · Vector search (ChromaDB) · LLM apps · Ollama · Evaluation · Prompt design
+**AI and data:** RAG · Embeddings · Vector search (ChromaDB) · LLM apps · Ollama · Prompt design
 **Languages:** Python · Java · JavaScript · SQL · C
 **Web and APIs:** Flask · React · Streamlit · REST APIs
 **Databases:** MySQL · SQLite · MongoDB · Firebase
