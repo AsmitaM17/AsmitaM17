@@ -1,47 +1,67 @@
+<div align="center">
+
 # Asmita Mukherjee
 
-AI Engineer (fresher) | Python, RAG, LLM applications, evaluation | Computer Science Engineering, 2026
+### AI Engineer · RAG · LLM Applications · Evaluation
 
-I build AI applications that answer from real data, and I measure whether they are right. My focus is retrieval-augmented generation (RAG), evaluation, and tool-using assistants.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented-6E56CF?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLMs-Ollama%20%7C%20Hosted-111827?style=for-the-badge)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**Open to:** AI Engineer, GenAI Developer, Software Engineer roles. Remote or on-site.
-**LinkedIn:** [linkedin.com/in/asmita-mukherjee-job](https://linkedin.com/in/asmita-mukherjee-job)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/asmita-mukherjee-job)
 
-## Projects
+</div>
 
-### [URL RAG Chatbot](https://github.com/AsmitaM17/url-rag-chatbot)
-**Problem:** Getting answers from a web page means reading the whole page.
-**What it solves:** Paste a URL, ask a question, and get an answer grounded in that page's content. Retrieval uses ChromaDB and MiniLM embeddings; answers come from a local Ollama model (gemma2:2b).
-**Stack:** Python, Streamlit, ChromaDB, sentence-transformers, Ollama, BeautifulSoup
-**In progress:** an evaluation harness that measures retrieval recall@k and answer faithfulness on a fixed question set, to choose chunk size and top-k with numbers.
+---
 
-### [Semantic Job Finder](https://github.com/AsmitaM17/semantic-job-finder)
-**Problem:** Job listings are ranked by keywords, which misses good matches.
-**What it solves:** Ranks job listings by semantic similarity to a profile, stores results in SQLite, and can write short fit notes with a local model.
-**Stack:** Python, Streamlit, SQLite, ChromaDB, Ollama
+## About
 
-### [College Management System](https://github.com/AsmitaM17/college-Management-system)
-**Problem:** Student and faculty records are managed across paper forms and spreadsheets.
-**What it solves:** Role-based login and CRUD for students and faculty, with a REST API between the front end and the database.
-**Stack:** React, Flask, MySQL, REST APIs
-**In progress:** a records assistant that answers questions by calling the same API, with role checks enforced in the backend.
+I build AI applications that answer from real data, and I measure whether they are right.
+My focus is **retrieval-augmented generation (RAG)**, **LLM evaluation**, and **tool-using assistants**.
 
-### [Job Tracker](https://github.com/AsmitaM17/job-tracker)
-**Problem:** Job applications get lost across inboxes and spreadsheets, and follow-ups get missed.
-**What it solves:** Tracks each application with status, follow-up dates, and a keyword match against the job description.
-**Stack:** Python (in progress)
+**Open to:** AI Engineer · GenAI Developer · Software Engineer
+**Location:** India · Open to remote and on-site roles
+
+---
+
+## Featured projects
+
+| Project | Problem it solves | Stack | Status |
+|---|---|---|---|
+| [**URL RAG Chatbot**](https://github.com/AsmitaM17/url-rag-chatbot) | Reading a long web page to find one answer | Streamlit · ChromaDB · Ollama · MiniLM | Live; evaluation harness in progress |
+| [**Semantic Job Finder**](https://github.com/AsmitaM17/semantic-job-finder) | Keyword search misses good matches | Streamlit · SQLite · ChromaDB · Ollama | Working |
+| [**College Management System**](https://github.com/AsmitaM17/college-Management-system) | Student and faculty records spread across forms | React · Flask · MySQL · REST | Working; role-based login |
+| [**Job Tracker**](https://github.com/AsmitaM17/job-tracker) | Applications and follow-ups get lost | Python | In progress |
+
+---
+
+## Current focus
+
+- **RAG evaluation:** retrieval metrics (recall@k, MRR), faithfulness checks, and CI evals
+- **LLM infrastructure:** model routing, fallbacks, caching, and observability
+- **MCP:** exposing tools and data to AI assistants with permission checks in the server
+
+---
 
 ## Skills
 
-- **AI:** RAG, embeddings, vector search (ChromaDB), LLM applications, Ollama, evaluation
-- **Languages:** Python, Java, JavaScript, SQL, C
-- **Web:** Flask, React, Streamlit, REST APIs
-- **Data:** MySQL, SQLite, MongoDB
-- **Tools:** Git, GitHub, Docker
+**AI and data:** RAG · Embeddings · Vector search (ChromaDB) · LLM apps · Ollama · Evaluation · Prompt design
+**Languages:** Python · Java · JavaScript · SQL · C
+**Web and APIs:** Flask · React · Streamlit · REST APIs
+**Databases:** MySQL · SQLite · MongoDB · Firebase
+**Tools:** Git · GitHub · Docker · Postman
 
-## Currently learning
+---
 
-- Measuring LLM output quality: retrieval metrics, faithfulness checks, adversarial testing
-- Tool-calling assistants with permission checks in the backend
+## Writing
 
-I write about what I build on LinkedIn, mostly AI engineering with honest notes on what failed.
+I post about what I build on LinkedIn: AI engineering, with honest notes on what failed and what I measured.
+
+<div align="center">
+
+**If you're hiring for AI roles, let's talk:** [LinkedIn](https://linkedin.com/in/asmita-mukherjee-job)
+
+</div>
