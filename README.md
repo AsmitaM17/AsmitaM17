@@ -31,9 +31,13 @@ My focus is **retrieval-augmented generation (RAG)** and **LLM applications**.
 
 | Project | What it does | Stack |
 |---|---|---|
-| **URL RAG Chatbot** | Answers questions from a web page | Python · Streamlit · ChromaDB · Ollama |
-| **College Management System** | Role-based login and student records | React · Flask · MySQL |
+| [**URL RAG Chatbot**](https://github.com/AsmitaM17/ai-engineer-projects/tree/main/projects/url-rag-chatbot) | Answers questions from a web page | Python · Streamlit · ChromaDB · Ollama |
+| [**College Management System**](https://github.com/AsmitaM17/ai-engineer-projects/tree/main/projects/college-management-system) | Role-based login and student records | React · Flask · MySQL |
 | **JuggadRide** (final-year team project) | Ride sharing for personal vehicle owners | Flutter · Firebase · Google Maps |
+
+---
+
+**All projects, including the ones I am working on:** [ai-engineer-projects](https://github.com/AsmitaM17/ai-engineer-projects)
 
 ---
 
