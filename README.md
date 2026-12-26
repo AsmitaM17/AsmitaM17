@@ -19,7 +19,7 @@
 
 ## About
 
-I build AI applications that answer from real data, and I measure whether they are right.
+I build AI applications that answer from real data, and I am building ways to measure whether they are right.
 My focus is **retrieval-augmented generation (RAG)**, **LLM evaluation**, and **tool-using assistants**.
 
 **Open to:** AI Engineer · GenAI Developer · Software Engineer
@@ -27,14 +27,16 @@ My focus is **retrieval-augmented generation (RAG)**, **LLM evaluation**, and **
 
 ---
 
-## Featured projects
+## Projects
 
 | Project | Problem it solves | Stack | Status |
 |---|---|---|---|
-| [**URL RAG Chatbot**](https://github.com/AsmitaM17/url-rag-chatbot) | Reading a long web page to find one answer | Streamlit · ChromaDB · Ollama · MiniLM | Live; evaluation harness in progress |
-| [**Semantic Job Finder**](https://github.com/AsmitaM17/semantic-job-finder) | Keyword search misses good matches | Streamlit · SQLite · ChromaDB · Ollama | Working |
-| [**College Management System**](https://github.com/AsmitaM17/college-Management-system) | Student and faculty records spread across forms | React · Flask · MySQL · REST | Working; role-based login |
-| [**Job Tracker**](https://github.com/AsmitaM17/job-tracker) | Applications and follow-ups get lost | Python | In progress |
+| **RAG Evaluation Platform** | RAG answers are rarely measured | Streamlit · ChromaDB · Ollama · MiniLM | Chatbot built; evaluation in progress |
+| **LLM Gateway** | No shared control over model cost, reliability or routing | FastAPI · Ollama · SQLite | In progress |
+| **MCP Tools Server** | AI assistants need safe access to data | Python · MCP · Flask | In progress |
+| **College Management System** | Student and faculty records spread across forms | React · Flask · MySQL · REST | Built; role-based login |
+
+Code is private for now and available on request.
 
 ---
 
@@ -55,10 +57,6 @@ My focus is **retrieval-augmented generation (RAG)**, **LLM evaluation**, and **
 **Tools:** Git · GitHub · Docker · Postman
 
 ---
-
-## Writing
-
-I post about what I build on LinkedIn: AI engineering, with honest notes on what failed and what I measured.
 
 <div align="center">
 
